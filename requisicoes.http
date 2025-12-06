@@ -1,0 +1,15 @@
+POST http://localhost:3333/courses
+Content-Type: application/json
+
+{
+    "title": "Curso de Angular"
+}
+
+###
+
+GET http://localhost:3333/courses
+
+###
+
+GET http://localhost:3333/courses/6d32021f-444f-4993-93e3-abe98bb8e49f
+ 
